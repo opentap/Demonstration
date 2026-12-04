@@ -4,7 +4,7 @@
     <TargetFramework>netstandard2.0</TargetFramework>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
-    <OpenTapVersion>9.35.1</OpenTapVersion>
+    <OpenTapVersion>9.36.0-rc.1+3d69cf6c</OpenTapVersion>
     <OutputPath>$(MSBuildThisFileDirectory)/bin/$(Configuration)</OutputPath>
   </PropertyGroup>
 
